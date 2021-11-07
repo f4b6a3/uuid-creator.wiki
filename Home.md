@@ -1,8 +1,6 @@
 UUID Creator
 ======================================================
 
-A Java library for generating and handling RFC-4122 UUIDs.
-
 This library was designed to be _easy to use_. The only things you have to know are what a UUID is and what type you need.
 
 If you just want a _random_ UUID, which is the most common case, use this single line of code:
