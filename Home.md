@@ -22,3 +22,8 @@ UUID uuid = UuidCreator.getTimeOrdered();
 ```
 
 All UUID types can be generated from the [facade](https://en.wikipedia.org/wiki/Facade_pattern) `UuidCreator`.
+
+Recommended readings
+------------------------------------------------------
+
+* [How to Do UUID as Primary Keys the Right Way](https://dzone.com/articles/uuid-as-primary-keys-how-to-do-it-right)
