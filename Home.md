@@ -25,6 +25,6 @@ All UUID types can be generated from the [facade](https://en.wikipedia.org/wiki/
 
 Recommended readings
 ------------------------------------------------------
-
+* [What is a UUID? (watch the video)](https://www.techtarget.com/searchapparchitecture/definition/UUID-Universal-Unique-Identifier)
 * [A Complete Guide to UUID Versions (v1, v4, v5)](https://www.sohamkamani.com/uuid-versions-explained)
 * [How to Do UUID as Primary Keys the Right Way](https://dzone.com/articles/uuid-as-primary-keys-how-to-do-it-right)
