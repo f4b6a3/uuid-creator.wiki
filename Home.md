@@ -28,3 +28,4 @@ Recommended readings
 * [What is a UUID? (watch the video)](https://www.techtarget.com/searchapparchitecture/definition/UUID-Universal-Unique-Identifier)
 * [A Complete Guide to UUID Versions (v1, v4, v5)](https://www.sohamkamani.com/uuid-versions-explained)
 * [How to Do UUID as Primary Keys the Right Way](https://dzone.com/articles/uuid-as-primary-keys-how-to-do-it-right)
+* [Random UUID as a Primary Key in the Relational Database](https://github.com/croz-ltd/klokwrk-project/blob/feature_currentWork/support/documentation/article/random-uuid-as-database-primary-key/random-uuid-as-database-primary-key.md)
