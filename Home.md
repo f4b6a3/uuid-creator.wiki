@@ -29,3 +29,4 @@ Recommended readings
 * [A Complete Guide to UUID Versions (v1, v4, v5)](https://www.sohamkamani.com/uuid-versions-explained)
 * [How to Do UUID as Primary Keys the Right Way](https://dzone.com/articles/uuid-as-primary-keys-how-to-do-it-right)
 * [Random UUID as a Primary Key in the Relational Database](https://github.com/croz-ltd/klokwrk-project/blob/master/support/documentation/article/random-uuid-as-database-primary-key/random-uuid-as-database-primary-key.md)
+* [Analyzing New Unique Identifier Formats (UUIDv6, UUIDv7, and UUIDv8)](https://blog.devgenius.io/analyzing-new-unique-identifier-formats-uuidv6-uuidv7-and-uuidv8-d6cc5cd7391a)
