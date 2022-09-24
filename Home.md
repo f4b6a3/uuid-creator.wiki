@@ -1,5 +1,3 @@
-UUID Creator
-======================================================
 
 This wiki is being rewritten from scratch. 
 
