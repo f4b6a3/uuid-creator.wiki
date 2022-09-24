@@ -1,9 +1,9 @@
 UUID Creator
 ======================================================
 
-This library was designed to be _easy to use_.
+This wiki is being rewritten from scratch. 
 
-This wiki is being rewritten from scratch. Visit the new pages for [utilities](https://github.com/f4b6a3/uuid-creator/wiki/3.0.-Library-utilities) and [codecs](https://github.com/f4b6a3/uuid-creator/wiki/4.0.-Library-codecs).
+Visit the new pages for [utilities](https://github.com/f4b6a3/uuid-creator/wiki/3.0.-Library-utilities) and [codecs](https://github.com/f4b6a3/uuid-creator/wiki/4.0.-Library-codecs).
 
 Recommended readings
 ------------------------------------------------------
