@@ -1,27 +1,11 @@
 UUID Creator
 ======================================================
 
-This library was designed to be _easy to use_. The only things you have to know are what a UUID is and what type you need.
-
-If you just want a _random_ UUID, which is the most common case, use this single line of code:
-
-```java
-UUID uuid = UuidCreator.getRandomBased();
-```
-
-Or if you want a UUID that is _based on_ creation time, use this line of code:
-
-```java
-UUID uuid = UuidCreator.getTimeBased();
-```
-
-Or if you want a UUID that is _ordered by_ creation time, use this line:
-
-```java
-UUID uuid = UuidCreator.getTimeOrdered();
-```
+This library was designed to be _easy to use_.
 
 All UUID types can be generated from the [facade](https://en.wikipedia.org/wiki/Facade_pattern) `UuidCreator`.
+
+This wiki is being rewritten from scratch. Visit the new page for [library utilities](https://github.com/f4b6a3/uuid-creator/wiki/3.0.-Library-utilities).
 
 Recommended readings
 ------------------------------------------------------
