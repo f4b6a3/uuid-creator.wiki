@@ -3,8 +3,6 @@ UUID Creator
 
 This library was designed to be _easy to use_.
 
-All UUID types can be generated from the [facade](https://en.wikipedia.org/wiki/Facade_pattern) `UuidCreator`.
-
 This wiki is being rewritten from scratch. Visit the new page for [library utilities](https://github.com/f4b6a3/uuid-creator/wiki/3.0.-Library-utilities).
 
 Recommended readings
