@@ -1,4 +1,6 @@
 
+<p align='right'><i>The work in itself is all; if it pleases you, my good reader, I am paid for the task; if you don't like it, I'll pay you with a flick, and goodbye.</i><br>&ndash; Machado de Assis</p>
+
 This wiki is being rewritten from scratch. 
 
 Visit the new pages for [utilities](https://github.com/f4b6a3/uuid-creator/wiki/3.0.-Library-utilities) and [codecs](https://github.com/f4b6a3/uuid-creator/wiki/4.0.-Library-codecs).
